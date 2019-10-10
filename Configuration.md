@@ -92,7 +92,7 @@ System and site options are stored in YAML format respectively in `config/system
 |`admin.session_timeout`| Number of minutes before session expires | `20` |
 |`admin.avatar_size`| Avatar image size in pixels | `512` |
 
-### All the defaults
+### All the system defaults
 ```yaml
 charset: utf-8
 date.format: m/d/Y
@@ -127,4 +127,29 @@ admin.login_reset_time: 300
 admin.logout_redirect: login
 admin.session_timeout: 20
 admin.avatar_size: 512
+```
+
+## Site options
+| Option  | Description |Default|
+|---------|-------------|-------|
+|`title`| Site title | `Formwork` |
+|`aliases`| List containing route aliases [see below](#route-aliases)  | `{}` |
+|`metadata`| List containing site metadata | [See below](#all-the-site-defaults) |
+
+### Route aliases
+Route aliases are useful when you need to add alternate routes to a page. For example if you want the route `/home/` redirect to the index page you’ll write:
+```yaml
+aliases:
+  home: '/index/'
+```
+
+### All the site defaults
+```yaml
+title: Formwork
+aliases: {}
+metadata:
+  charset: utf-8       # Same as `charset` system option
+  author: null
+  description: null
+  generator: Formwork  # Same as `metadata.set_generator` system option
 ```
