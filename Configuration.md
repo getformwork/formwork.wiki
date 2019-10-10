@@ -75,11 +75,16 @@ System and site options are stored in YAML format respectively in `config/system
 |-------------|-------------|-------|
 |`metadata.set_generator`| Whether to expose `Formwork` in `<meta name="generator">` tag (the version is omitted) | `true` |
 
+### Statistics options
+|    Option   | Description |Default|
+|-------------|-------------|-------|
+|`statistics.enabled`| Whether to track views and unique visitors (`true` or `false`) | `true` |
+
 ### Admin options
 |    Option   | Description |Default|
 |-------------|-------------|-------|
 |`admin.enabled`| Whether the Administration Panel is enabled | `true` |
-|`admin.root`| The admin default root | `/admin/` |
+|`admin.root`| The admin root. It can contain more than one level, e.g. `/my/administration/panel/`. | `/admin/` |
 |`admin.lang`| The default admin language code | `en` |
 |`admin.login_attempts`| Maximum number of failed login attempts | `10` |
 |`admin.login_reset_time`| Number of seconds before login is available again after the maximum number of unsuccessful attempts | `300` |
