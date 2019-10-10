@@ -133,7 +133,7 @@ admin.avatar_size: 512
 | Option  | Description |Default|
 |---------|-------------|-------|
 |`title`| Site title | `Formwork` |
-|`aliases`| List containing route aliases [see below](#route-aliases)  | `{}` |
+|`aliases`| List containing route aliases ([see below](#route-aliases)) | `{}` |
 |`metadata`| List containing site metadata | [See below](#all-the-site-defaults) |
 
 ### Route aliases
