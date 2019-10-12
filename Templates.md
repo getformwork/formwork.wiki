@@ -35,6 +35,32 @@ fields: # Template fields displayed in administration panel
         label: '{{pages.page.cacheable}}'
 ```
 
+### Extending schemes
+A scheme can extend another by defining the `extend` property. For example the default `post.yml` extends `page.yml`:
+
+```yaml
+title: Blog Post
+extend: page
+```
+### Children pages
+The `pages` property specifies if a template can have children pages and what templates are allowed. For example the Blog template can have children pages whose template is either Blog Post or Blog:
+
+```yaml
+title: Blog
+pages:
+    - post
+    - blog
+```
+
+On the other hand the Blog Post template cannot have children pages, so the `pages` property will be `false`:
+
+```yaml
+title: Blog Post
+pages: false
+```
+
+The properties `reverse-children` and `sortable-children` decide whether to display children pages in reverse order or make them reorderable in administration panel.
+
 ## Layouts
 Layouts are useful when defining page structures. They allow to write only once the code for page head and footer, indicating where to inject the template contents. For example, we can define the `site` layout:
 
