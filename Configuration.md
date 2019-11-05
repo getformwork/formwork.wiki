@@ -151,5 +151,5 @@ metadata:
   charset: utf-8       # Same as `charset` system option
   author: null
   description: null
-  generator: Formwork  # Same as `metadata.set_generator` system option
+  generator: Formwork  # Only if `metadata.set_generator` is true
 ```
