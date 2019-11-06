@@ -73,7 +73,7 @@ System and site options are stored in YAML format respectively in `config/system
 ### Metadata options
 |    Option   | Description |Default|
 |-------------|-------------|-------|
-|`metadata.set_generator`| Whether to expose `Formwork` in `<meta name="generator">` tag (the version is omitted) | `true` |
+|`metadata.set_generator`| Whether to expose `Formwork` in `<meta name="generator">` tag (the version is omitted). You can change the value in `site.yml` | `true` |
 
 ### Statistics options
 |    Option   | Description |Default|
@@ -148,8 +148,8 @@ aliases:
 title: Formwork
 aliases: {}
 metadata:
-  charset: utf-8       # Same as `charset` system option
-  author: null
-  description: null
-  generator: Formwork  # Only if `metadata.set_generator` is true
+   charset: utf-8       # Same as `charset` system option
+   author: null
+   description: null
+   generator: Formwork  # Only if `metadata.set_generator` is true
 ```
